@@ -5,7 +5,8 @@ Your own ROM files are translated into C, built with Visual Studio, and run nati
 fullscreen, picture options, remappable controls and game controller support.
 
 > **Status: playable.** The whole game has been played from the first stage to "The End" and back
-> to the attract mode only with 1 player so far. Sound and music work. 2, 3, 4 players have not been tested yet but will be soon. It is early software: see *Known limits*.
+> to the attract mode only with 1 player so far. Sound and music work. 2, 3, 4 players have not been tested
+yet but will be soon. It is early software: see *Known limits*.
 
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
@@ -27,8 +28,12 @@ That's all. The launcher does the rest:
 - **Translates the game, builds it, and starts it.**
 
 The first run takes several minutes, and the game may close and reopen by itself a few times while it
-finds code the translator hadn't seen yet. That is normal. Later runs start straight away, and
-`play.exe` can also be started directly. `Play Arabian Fight.bat rebuild` builds everything again.
+finds code the translator hadn't seen yet. That is normal.
+
+Later runs start straight away, and `play.exe` gets created after the game is built and can be used to start
+the game directly for future runs.
+
+`Play Arabian Fight.bat rebuild` builds everything again.
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
