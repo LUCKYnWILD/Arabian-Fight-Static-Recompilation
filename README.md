@@ -51,13 +51,13 @@ troubleshooting, are in [docs/building.md](docs/building.md).
 Everything can be changed in `controls.txt`, created on the first run. Edit it in Notepad and press
 **F5** in the game to read it again.
 
-| | Keyboard player 1 | Keyboard player 2 | Controller |
+| | Controller | Keyboard player 1 | Keyboard player 2 |
 |---|---|---|---|
-| Move | Arrow keys | I J K L | D-pad or left stick |
-| Attack | Z | N | X or Y |
-| Jump | X | M | A or B |
-| Coin | 5 | 6 | Back |
-| Start | 1 | 2 | Start |
+| Move | D-pad or left stick | Arrow keys | I J K L |
+| Attack | X or Y | Z | N |
+| Jump | A or B | X | M |
+| Coin | Back | 5 | 6 |
+| Start | Start | 1 | 2 |
 
 Players 3 and 4 use controllers (Start joins); they have no keyboard keys until you give them some
 in `controls.txt`. Up to four controllers are picked up in the order Windows lists them.
