@@ -22,9 +22,9 @@ fullscreen, picture options, remappable controls and game controller support.
 
 ## Quick start
 
-1. Head to the [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the Source Code (zip) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
-2. Install the two things (Python & Visual Studio) it can't install for you (see *What you'll need:* section above).
-3. Double-click **`Play Arabian Fight.bat`**.
+1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the Source Code (zip) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+3. Install the two things (Python & Visual Studio) it can't install for you (see *What you'll need:* section above).
+4. Double-click **`Play Arabian Fight.bat`**.
 
 That's all. The launcher does the rest:
 
@@ -37,12 +37,11 @@ That's all. The launcher does the rest:
 - **Translates the game, builds it, and starts it.**
 
 The first run takes several minutes, and the game may close and reopen by itself a few times while it
-finds code the translator hadn't seen yet. That is normal and you may close the game at any moment during this time it will not break anything.
+finds code the translator hadn't seen yet. This is normal and you may play the game and/or close the game at any moment during this time, it will not break anything.
 
-Later runs start straight away, and
-`play.exe` will be created in the project folder which can be used to start the game directly once it has built the game from your ROM.
+`play.exe` will be created in the main project folder and can be conveniently used to easily launch the game directly once it has built the game from your ROM.
 
-`Play Arabian Fight.bat rebuild` builds everything again.
+`Play Arabian Fight.bat rebuild` builds everything again and relaunches the game once it finishes.
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
