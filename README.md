@@ -30,13 +30,13 @@ they are shown here only to illustrate the project, which includes none of the g
 - Your `arabfgt.zip` (the World version is the one tested)
 - [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH" when installing)
 - [Visual Studio](https://visualstudio.microsoft.com/downloads/) (the free Community edition is fine) with the ["Desktop development with C++" workload](https://learn.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=msvc-180)
-- SDL2 (SDL 2, not 3): `Build Arabian Fight.bat` downloads it for you automatically
+- SDL2 (SDL 2, not 3): **`Build Arabian Fight.bat`** downloads it for you automatically
 - Optional: [MAME](https://www.mamedev.org/), once, to record where the game's code is
   (see [docs/building.md](docs/building.md)). Without it the first build just restarts a few more times.
 
 ## Quick start
 
-1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the `ArabianFight.zip` to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the **`ArabianFight.zip`** to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
 3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Build Arabian Fight.bat`**.
 
@@ -54,10 +54,10 @@ The first run can take several minutes and the game may close and reopen by itse
 finds code the translator hasn't seen yet. This is normal and you can either let the attract mode play for a bit,
 play the game, and/or close the game at any moment during this time, it will not break anything.
 
-`Play Arabian Fight.exe` will be created in the main project folder after the first launch and it can be conveniently used
+**`Play Arabian Fight.exe`** will be created in the main project folder after the first launch and it can be conveniently used
 to easily launch the game directly once it has built the game from your own ROM.
 
-Running the command: `Build Arabian Fight.bat rebuild` within a cmd window within your project folder will build
+Running the command: **`Build Arabian Fight.bat rebuild`** within a cmd window within your project folder will build
 the game again and relaunches the game once it finishes. (This is only necessary if you need to re-build the game
 again because you want to or if there is a problem with your previous build).
 
