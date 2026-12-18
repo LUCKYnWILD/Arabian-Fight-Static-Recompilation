@@ -5,7 +5,7 @@ Your own ROM files are translated into C, built with Visual Studio, and run nati
 fullscreen, picture options, remappable controls and game controller support.
 
 > **Status: playable.** The whole game has been played from the first stage to "The End" and back
-> to the attract mode. Sound and music work. It is early software: see *Known limits*.
+> to the attract mode only with 1 player so far. Sound and music work. 2, 3, 4 players have not been tested yet but will be soon. It is early software: see *Known limits*.
 
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
