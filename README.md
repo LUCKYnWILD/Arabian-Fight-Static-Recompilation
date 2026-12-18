@@ -37,8 +37,12 @@ That's all. The launcher does the rest:
 - **Translates the game, builds it, and starts it.**
 
 The first run takes several minutes, and the game may close and reopen by itself a few times while it
-finds code the translator hadn't seen yet. That is normal. Later runs start straight away, and
-`play.exe` can also be started directly. `Play Arabian Fight.bat rebuild` builds everything again.
+finds code the translator hadn't seen yet. That is normal and you may close the game at any moment during this time it will not break anything.
+
+Later runs start straight away, and
+`play.exe` will be created in the project folder which can be used to start the game directly once it has built the game from your ROM.
+
+`Play Arabian Fight.bat rebuild` builds everything again.
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
