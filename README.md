@@ -13,12 +13,12 @@ yet but will be soon. It is early software: see *Known limits*.
 
 ## Screenshots
 
-<p align="center"><img src="docs/screenshots/title-screen.png" alt="Title screen" width="560"></p>
+<p align="center"><img src="docs/screenshots/TitleScreen.png" alt="Title screen" width="560"></p>
 
 <p align="center">
-<img src="docs/screenshots/character-intro.png" alt="Sinbat special move" width="32%">
-<img src="docs/screenshots/gameplay.png" alt="Gameplay" width="32%">
-<img src="docs/screenshots/boss-intro.png" alt="Sazabi" width="32%">
+<img src="docs/screenshots/SinbatSpecial.png" alt="Sinbat special move" width="32%">
+<img src="docs/screenshots/Gameplay.png" alt="Gameplay" width="32%">
+<img src="docs/screenshots/Sazabis.png" alt="Sazabi" width="32%">
 </p>
 
 Screenshots of the game running in this port. Arabian Fight and its artwork are the property of Sega;
