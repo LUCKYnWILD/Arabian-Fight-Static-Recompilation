@@ -57,7 +57,7 @@ play the game, and/or close the game at any moment during this time, it will not
 `Play Arabian Fight.exe` will be created in the main project folder after the first launch and it can be conveniently used
 to easily launch the game directly once it has built the game from your own ROM.
 
-Running the command: `Play Arabian Fight.bat rebuild` within a cmd window within your project folder will build
+Running the command: `Build Arabian Fight.bat rebuild` within a cmd window within your project folder will build
 the game again and relaunches the game once it finishes. (This is only necessary if you need to re-build the game
 again because you want to or if there is a problem with your previous build).
 
