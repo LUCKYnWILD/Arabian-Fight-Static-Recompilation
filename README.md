@@ -10,9 +10,19 @@ fullscreen, picture options, remappable controls and game controller support.
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
 
+## What you'll need (prerequisites):
+
+- Windows 10 or 11
+- Your `arabfgt.zip` (the World version is the one tested)
+- [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH" when installing)
+- Visual Studio with the "Desktop development with C++" workload (the free Community edition is fine)
+- SDL2 (SDL 2, not 3): `Play Arabian Fight.bat` downloads it for you
+- Optional: [MAME](https://www.mamedev.org/), once, to record where the game's code is
+  (see [docs/building.md](docs/building.md)). Without it the first build just restarts a few more times.
+
 ## Quick start
 
-1. Get this project onto your PC (Code > Download ZIP on GitHub, then unzip it).
+1. Head to the Releases section and download the source code.zip and extract it into a folder onto your PC or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two things it can't install for you (see *What you need*).
 3. Double-click **`Play Arabian Fight.bat`**.
 
@@ -32,16 +42,6 @@ finds code the translator hadn't seen yet. That is normal. Later runs start stra
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
-
-## What you need
-
-- Windows 10 or 11
-- Your `arabfgt.zip` (the World version is the one tested)
-- [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH" when installing)
-- Visual Studio with the "Desktop development with C++" workload (the free Community edition is fine)
-- SDL2 (SDL 2, not 3): `Play Arabian Fight.bat` downloads it for you
-- Optional: [MAME](https://www.mamedev.org/), once, to record where the game's code is
-  (see [docs/building.md](docs/building.md)). Without it the first build just restarts a few more times.
 
 ## Controls
 
