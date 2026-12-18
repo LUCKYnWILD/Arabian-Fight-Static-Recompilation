@@ -5,8 +5,7 @@ Your own ROM files are translated into C, built with Visual Studio, and run nati
 fullscreen, picture options, remappable controls and game controller support.
 
 > **Status: playable.** The whole game has been played from the first stage to "The End" and back
-> to the attract mode only with 1 player so far. Sound and music work. 2, 3, 4 players have not been tested
-yet but will be soon. It is early software: see *Known limits*.
+> to the attract mode. Sound and music work. It is early software: see *Known limits*.
 
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
@@ -28,12 +27,8 @@ That's all. The launcher does the rest:
 - **Translates the game, builds it, and starts it.**
 
 The first run takes several minutes, and the game may close and reopen by itself a few times while it
-finds code the translator hadn't seen yet. That is normal.
-
-Later runs start straight away, and `play.exe` gets created after the game is built and can be used to start
-the game directly for future runs.
-
-`Play Arabian Fight.bat rebuild` builds everything again.
+finds code the translator hadn't seen yet. That is normal. Later runs start straight away, and
+`play.exe` can also be started directly. `Play Arabian Fight.bat rebuild` builds everything again.
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
@@ -113,6 +108,28 @@ part of this project.
 - No save states, no rewind, no shaders.
 - Tested on one Windows machine so far. A build from an empty folder with `Play Arabian Fight.bat`
   works there.
+
+## Thanks
+
+This project would not exist without the **[SegaSonic port](https://github.com/cheviman/segasonic-port)**
+by Sebastian Toyos (`cheviman`), a static recompilation of SegaSonic the Hedgehog that runs on the same
+Sega System 32 board. It laid the groundwork that made this port possible, and its BSD-3-Clause
+licence let us build on it. From it came:
+
+- the V60 disassembler and the translator that turns V60 instructions into C
+- the V60 runtime that the translated code runs on
+- the System 32 board model: memory map, interrupts, timers, inputs and EEPROM
+- the tile and sprite video code
+- the YM3438 and RF5C68 sound chip models and the sound board's memory and ports
+
+What is specific to Arabian Fight is built on top of that: finding this game's code, its protection
+handling, the extra input chip for players 3 and 4, the Z80 sound CPU interpreter, the SDL2 window,
+controls and picture options, and the one-click launcher.
+
+Thanks also to the **[MAME](https://www.mamedev.org/)** team, whose System 32 emulation documents
+the hardware and is the reference everything here is checked against, and to Aaron Giles for
+**[ymfm](https://github.com/aaronsgiles/ymfm)**, whose sound chip behaviour the YM3438 model follows. Full
+credits and licences are in [NOTICE.md](NOTICE.md).
 
 ## Contributing
 
