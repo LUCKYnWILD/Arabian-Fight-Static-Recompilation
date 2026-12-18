@@ -116,7 +116,7 @@ the sound chip models.
 
 | | |
 |---|---|
-| `Build Arabian Fight.bat`, `launcher\` | The one-click launcher and its helper scripts |
+| `Build Arabian Fight.bat`, `launcher\` `build_and_run.bat` | The one-click launcher and its helper scripts |
 | `build_rom.py`, `build_gfx.py`, `build_sound.py` | Make the data files from your ROM zip |
 | `trace_seeds.py`, `explore.py`, `generate.py`, `disassembler.py`, `v60\` | Find the game's code and translate it to C |
 | `runtime\`, `include\` | The System 32 board, video, sound and the SDL2 window |
