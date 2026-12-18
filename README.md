@@ -54,8 +54,10 @@ Everything can be changed in `controls.txt`, created on the first run. Edit it i
 | | Keyboard player 1 | Keyboard player 2 | Controller |
 |---|---|---|---|
 | Move | Arrow keys | I J K L | D-pad or left stick |
-| Attack / Jump | Z / X | N / M | X or Y / A or B |
-| Coin / Start | 5 / 1 | 6 / 2 | Back / Start |
+| Attack | Z | N | X or Y |
+| Jump | X | M | A or B |
+| Coin | 5 | 6 | Back |
+| Start | 1 | 2 | Start |
 
 Players 3 and 4 use controllers (Start joins); they have no keyboard keys until you give them some
 in `controls.txt`. Up to four controllers are picked up in the order Windows lists them.
