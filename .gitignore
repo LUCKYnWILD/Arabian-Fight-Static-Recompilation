@@ -1,0 +1,34 @@
+# Never commit anything made from the game's ROMs: the ROM zips, the files built from them,
+# the game's code in any other form, and the program built from it.
+*.zip
+*.bin
+*.rom
+generated/
+code.txt
+unresolved.txt
+seeds.txt
+more_seeds.txt
+*.tr
+context.txt
+
+# Built programs and build leftovers
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+obj/
+objplay/
+build.log
+SDL2-*/
+
+# Your own settings, saves and reports
+eeprom.bin
+controls.txt
+picture.txt
+fullscreen.txt
+boot_report.txt
+screens.png
+*.png
+__pycache__/
+*.pyc
