@@ -5,7 +5,8 @@ Your own ROM files are translated into C, built with Visual Studio, and run nati
 fullscreen, picture options, remappable controls and game controller support.
 
 > **Status: playable.** The whole game has been played from the first stage to "The End" and back
-> to the attract mode. Sound and music work. It is early software: see *Known limits*.
+> to the attract mode only with 1 player tested so far. Sound and music work with seemingly no major issues.
+It is early software: see *Known limits*.
 
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
@@ -15,18 +16,18 @@ fullscreen, picture options, remappable controls and game controller support.
 - Windows 10 or 11
 - Your `arabfgt.zip` (the World version is the one tested)
 - [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH" when installing)
-- Visual Studio with the "Desktop development with C++" workload (the free Community edition is fine)
-- SDL2 (SDL 2, not 3): `Play Arabian Fight.bat` downloads it for you
+- [Visual Studio](https://visualstudio.microsoft.com/downloads/) (the free Community edition is fine) with the ["Desktop development with C++" workload](https://learn.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=msvc-180)
+- SDL2 (SDL 2, not 3): `Play Arabian Fight.bat` downloads it for you automatically
 - Optional: [MAME](https://www.mamedev.org/), once, to record where the game's code is
   (see [docs/building.md](docs/building.md)). Without it the first build just restarts a few more times.
 
 ## Quick start
 
 1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the Source Code (zip) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
-3. Install the two things (Python & Visual Studio) it can't install for you (see *What you'll need:* section above).
-4. Put your `arabfgt.zip` romset in the main game project folder alongside the other files you just extracted and then Double-click **`Play Arabian Fight.bat`**.
+2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
+3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Play Arabian Fight.bat`**.
 
-That's all. The launcher does the rest:
+That is all and the launcher does the rest!
 
 - **Finds your ROM.** It looks for `arabfgt.zip` in the project folder, then in a `roms` folder
   inside it, in the folder above it, and in your Downloads folder. If it isn't in any of those, a
@@ -36,12 +37,16 @@ That's all. The launcher does the rest:
 - **Downloads SDL2** (the window, sound and controller library) if it isn't already there.
 - **Translates the game, builds it, and starts it.**
 
-The first run takes several minutes, and the game may close and reopen by itself a few times while it
-finds code the translator hadn't seen yet. This is normal and you may play the game and/or close the game at any moment during this time, it will not break anything.
+The first run can take several minutes and the game may close and reopen by itself a few times while it
+finds code the translator hasn't seen yet. This is normal and you can either let the attract mode play for a bit,
+play the game, and/or close the game at any moment during this time, it will not break anything.
 
-`play.exe` will be created in the main project folder and can be conveniently used to easily launch the game directly once it has built the game from your ROM.
+`play.exe` will be created in the main project folder after the first launch and it can be conveniently used
+to easily launch the game directly once it has built the game from your own ROM.
 
-`Play Arabian Fight.bat rebuild` builds everything again and relaunches the game once it finishes.
+Running the command: `Play Arabian Fight.bat rebuild` within a cmd window within your project folder will build
+the game again and relaunches the game once it finishes. (This is only necessary if you need to re-build the game
+again because you want to or if there is a problem with your previous build).
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
@@ -60,7 +65,11 @@ Everything can be changed in `controls.txt`, created on the first run. Edit it i
 | Start | Start | 1 | 2 |
 
 Players 3 and 4 use controllers (Start joins); they have no keyboard keys until you give them some
-in `controls.txt`. Up to four controllers are picked up in the order Windows lists them.
+in `controls.txt`.
+
+Up to four controllers are picked up in the order Windows lists them following the order in which they
+are connected to your PC. The button mappings for all players (1-4) follow the table above unless they are changed
+in the `controls.txt`.
 
 | Key | What it does |
 |---|---|
@@ -114,7 +123,7 @@ part of this project.
 - Tested on one Windows machine so far. A build from an empty folder with `Play Arabian Fight.bat`
   works there.
 
-## Thanks
+## Credit & thank you
 
 This project would not exist without the **[SegaSonic port](https://github.com/cheviman/segasonic-port)**
 by Sebastian Toyos (`cheviman`), a static recompilation of SegaSonic the Hedgehog that runs on the same
