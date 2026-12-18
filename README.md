@@ -36,7 +36,7 @@ they are shown here only to illustrate the project, which includes none of the g
 
 ## Quick start
 
-1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the `Arabian-Fight-Static-Recompilation.zip` to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the `ArabianFight.zip` to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
 3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Build Arabian Fight.bat`**.
 
