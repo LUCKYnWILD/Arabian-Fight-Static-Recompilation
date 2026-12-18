@@ -36,7 +36,7 @@ they are shown here only to illustrate the project, which includes none of the g
 
 ## Quick start
 
-1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the `Arabian-Fight-Static-Recompilation.zip` to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the `Arabian-Fight-Static-Recompilation.zip` to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
 3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Build Arabian Fight.bat`**.
 
@@ -116,13 +116,13 @@ the sound chip models.
 
 | | |
 |---|---|
-| `Build Arabian Fight.bat`, `launcher\` `build_and_run.bat` | The one-click launcher and its helper scripts |
+| `Build Arabian Fight.bat`, `launcher\build_and_run.bat` and the other files in `launcher\` | The one-click launcher and its helper scripts |
 | `build_rom.py`, `build_gfx.py`, `build_sound.py` | Make the data files from your ROM zip |
 | `trace_seeds.py`, `explore.py`, `generate.py`, `disassembler.py`, `v60\` | Find the game's code and translate it to C |
 | `runtime\`, `include\` | The System 32 board, video, sound and the SDL2 window |
 | `docs\`, `NOTICE.md`, `third_party\` | Documentation, credits and licences |
 
-`generated\`, `play.exe`, the `.bin` data files and your ROM zip are made on your PC and are never
+`generated\`, `Play Arabian Fight.exe`, the `.bin` data files and your ROM zip are made on your PC and are never
 part of this project.
 
 ## Known limits
@@ -133,7 +133,7 @@ part of this project.
 - Four-player mode and all four characters have had little testing, and so far there has been
   no accuracy comparison with MAME. Both are on the to-do list.
 - No save states, no rewind, no shaders.
-- Tested on one Windows machine so far. A build from an empty folder with `Play Arabian Fight.bat`
+- Tested on one Windows machine so far. A build from an empty folder with `Build Arabian Fight.bat`
   works there.
 
 ## Credit & thank you
