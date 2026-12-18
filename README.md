@@ -24,7 +24,7 @@ fullscreen, picture options, remappable controls and game controller support.
 
 1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the Source Code (zip) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 3. Install the two things (Python & Visual Studio) it can't install for you (see *What you'll need:* section above).
-4. Double-click **`Play Arabian Fight.bat`**.
+4. Put your `arabfgt.zip` romset in the main game project folder alongside the other files you just extracted and then Double-click **`Play Arabian Fight.bat`**.
 
 That's all. The launcher does the rest:
 
