@@ -22,8 +22,8 @@ fullscreen, picture options, remappable controls and game controller support.
 
 ## Quick start
 
-1. Head to the Releases section and download the source code.zip and extract it into a folder onto your PC or (Code > Download ZIP on GitHub, then unzip it).
-2. Install the two things it can't install for you (see *What you need*).
+1. Head to the [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/tag/v0.1.0) and download the Source Code (zip) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+2. Install the two things it can't install for you (see *What you'll need:* section above).
 3. Double-click **`Play Arabian Fight.bat`**.
 
 That's all. The launcher does the rest:
