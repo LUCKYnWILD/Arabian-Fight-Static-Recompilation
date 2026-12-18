@@ -30,7 +30,7 @@ they are shown here only to illustrate the project, which includes none of the g
 - Your `arabfgt.zip` (the World version is the one tested)
 - [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH" when installing)
 - [Visual Studio](https://visualstudio.microsoft.com/downloads/) (the free Community edition is fine) with the ["Desktop development with C++" workload](https://learn.microsoft.com/en-us/cpp/build/vscpp-step-0-installation?view=msvc-180)
-- SDL2 (SDL 2, not 3): `Play Arabian Fight.bat` downloads it for you automatically
+- SDL2 (SDL 2, not 3): `Build Arabian Fight.bat` downloads it for you automatically
 - Optional: [MAME](https://www.mamedev.org/), once, to record where the game's code is
   (see [docs/building.md](docs/building.md)). Without it the first build just restarts a few more times.
 
