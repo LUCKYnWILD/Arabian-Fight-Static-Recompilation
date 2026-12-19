@@ -1,5 +1,7 @@
 # Arabian Fight static recompilation
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 A static recompilation of Sega's 1992 arcade game **Arabian Fight** (System 32) for Windows PC.
 Your own ROM files are translated into C, built with Visual Studio, and run natively with sound,
 fullscreen, picture options, remappable controls and game controller support.
@@ -10,8 +12,6 @@ It is early software: see *Known limits*.
 
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
-
-[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/4184-arabian-fight/)
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ they are shown here only to illustrate the project, which includes none of the g
 
 ## Quick start
 
-1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the **`ArabianFight.zip`** to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
+1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the Windows zip (**`ArabianFight-v…-Windows-x64.zip`**) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
 3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Build Arabian Fight.bat`**.
 
@@ -65,6 +65,22 @@ again because you want to or if there is a problem with your previous build).
 
 If something goes wrong, the window stays open and says what to do. The steps by hand, and
 troubleshooting, are in [docs/building.md](docs/building.md).
+
+## Play with RecompLauncher
+
+This project works with [RecompLauncher](https://recomplauncher.com): the release zip carries a
+`recomplauncher.json`, so the launcher can install the game, set it up from your own ROM and keep it
+up to date. Once the game is listed there:
+
+1. Install it from RecompLauncher and pick your `arabfgt.zip` when it asks. The zip is only read, never
+   changed or moved, and nothing is downloaded.
+2. Wait while it builds the game on your PC. This needs the same two programs as the steps above
+   ([Python 3](https://www.python.org/downloads/) and Visual Studio with "Desktop development with C++"),
+   and takes several minutes the first time. After an update it only builds again if the game's code changed.
+3. Press Play.
+
+Your saves and settings (`eeprom.bin`, `controls.txt`, `picture.txt`, `fullscreen.txt`) are kept in the
+game's `recompdata\game` folder, and RecompLauncher backs them up. More in [docs/recomplauncher.md](docs/recomplauncher.md).
 
 ## Controls
 
@@ -122,6 +138,8 @@ the sound chip models.
 | `build_rom.py`, `build_gfx.py`, `build_sound.py` | Make the data files from your ROM zip |
 | `trace_seeds.py`, `explore.py`, `generate.py`, `disassembler.py`, `v60\` | Find the game's code and translate it to C |
 | `runtime\`, `include\` | The System 32 board, video, sound and the SDL2 window |
+| `recomplauncher.json`, `launcher\ArabianFight.c`, `launcher\prepare.py` | RecompLauncher support: its setup file, the small program it starts, and the setup step |
+| `tools\` | Makes the release zip |
 | `docs\`, `NOTICE.md`, `third_party\` | Documentation, credits and licences |
 
 `generated\`, `Play Arabian Fight.exe`, the `.bin` data files and your ROM zip are made on your PC and are never
@@ -135,6 +153,7 @@ part of this project.
 - Four-player mode and all four characters have had little testing, and so far there has been
   no accuracy comparison with MAME. Both are on the to-do list.
 - No save states, no rewind, no shaders.
+- The RecompLauncher support has not been tried inside RecompLauncher itself yet.
 - Tested on one Windows machine so far. A build from an empty folder with `Build Arabian Fight.bat`
   works there.
 
