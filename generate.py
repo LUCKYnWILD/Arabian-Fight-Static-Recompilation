@@ -4,6 +4,7 @@
 Run:  py generate.py   (then build.bat to check that the C compiles)
 The C files are the game's code in another form: keep them to yourself.
 """
+import os
 from collections import Counter
 from pathlib import Path
 
@@ -195,7 +196,8 @@ void game_step(void);
 
 
 def main():
-    folder = Path(__file__).resolve().parent
+    # RecompLauncher builds in its own data folder; with ARABFGT_WORKDIR unset nothing changes
+    folder = Path(os.environ.get("ARABFGT_WORKDIR") or Path(__file__).resolve().parent)
     image = folder / "maincpu.bin"
     if not image.exists():
         raise SystemExit("maincpu.bin not found. Run build_rom.py first.")

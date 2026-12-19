@@ -3,6 +3,7 @@
 
 Run:  py build_sound.py
 """
+import os
 from pathlib import Path
 
 import build_rom
@@ -24,7 +25,8 @@ def build(files):
 
 
 def main():
-    folder = Path(__file__).resolve().parent
+    # RecompLauncher builds in its own data folder; with ARABFGT_WORKDIR unset nothing changes
+    folder = Path(os.environ.get("ARABFGT_WORKDIR") or Path(__file__).resolve().parent)
     (folder / "soundrom.bin").write_bytes(build(build_rom.read_zips(folder)))
     print("Wrote soundrom.bin")
 

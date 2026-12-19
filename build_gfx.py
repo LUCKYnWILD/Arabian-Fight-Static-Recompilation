@@ -3,6 +3,7 @@
 
 Run:  py build_gfx.py
 """
+import os
 from pathlib import Path
 
 import build_rom
@@ -38,7 +39,8 @@ def build(files):
 
 
 def main():
-    folder = Path(__file__).resolve().parent
+    # RecompLauncher builds in its own data folder; with ARABFGT_WORKDIR unset nothing changes
+    folder = Path(os.environ.get("ARABFGT_WORKDIR") or Path(__file__).resolve().parent)
     tiles, sprites = build(build_rom.read_zips(folder))
     (folder / "tiles.bin").write_bytes(tiles)
     (folder / "sprites.bin").write_bytes(sprites)

@@ -2,8 +2,6 @@
 
 <a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/4184-arabian-fight/)
-
 A static recompilation of Sega's 1992 arcade game **Arabian Fight** (System 32) for Windows PC.
 Your own ROM files are translated into C, built with Visual Studio, and run natively with sound,
 fullscreen, picture options, remappable controls and game controller support.

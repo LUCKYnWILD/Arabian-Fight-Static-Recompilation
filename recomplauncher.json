@@ -1,0 +1,51 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "repo": "LUCKYnWILD/Arabian-Fight-Static-Recompilation",
+  "name": "Arabian Fight",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your arcade ROM set of Arabian Fight (arabfgt.zip, the World version).",
+      "help": "The same zip file MAME uses. Pick the zip itself, do not unpack it.",
+      "formats": [{ "type": "file", "extensions": ["zip"] }]
+    }
+  ],
+  "start": {
+    "program": ["ArabianFight.exe"],
+    "args": ["--data={data}"]
+  },
+  "prepare": {
+    "program": ["ArabianFight.exe"],
+    "args": ["--prepare", "--game={input:game}", "--data={data}"],
+    "label": "Building the game from your ROM",
+    "done": ["{data}/game/arabfgt.exe", "{data}/game/build.ok"],
+    "keeps_copy": true
+  },
+  "saves": [
+    "{data}/game/eeprom.bin",
+    "{data}/game/controls.txt",
+    "{data}/game/picture.txt",
+    "{data}/game/fullscreen.txt"
+  ],
+  "folders": {
+    "game": [{ "path": "{data}/game" }],
+    "logs": [{ "path": "{data}/game" }]
+  },
+  "actions": [
+    {
+      "id": "files",
+      "label": "Open Settings Folder",
+      "help": "controls.txt, picture.txt and fullscreen.txt are here. Edit controls.txt in Notepad, then press F5 in the game.",
+      "open": "game"
+    }
+  ],
+  "exit_codes": {
+    "3": "The game hasn't been set up yet. Press Set Up Again on its page and pick your arabfgt.zip."
+  },
+  "system": {
+    "windows": { "version": "10" },
+    "minimum": { "os": "Windows 10 or 11" },
+    "notes": "Setting the game up builds it on your PC, so it needs Python 3 and Visual Studio with the \"Desktop development with C++\" workload."
+  }
+}

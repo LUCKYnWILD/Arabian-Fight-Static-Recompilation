@@ -6,6 +6,7 @@ if present. Run:  py explore.py
 Writes code.txt (the instructions) and unresolved.txt (where it got stuck).
 Keep code.txt to yourself: it is the game's code.
 """
+import os
 import re
 from collections import Counter
 from pathlib import Path
@@ -226,7 +227,8 @@ def read_seeds(path):
 
 
 def main():
-    folder = Path(__file__).resolve().parent
+    # RecompLauncher builds in its own data folder; with ARABFGT_WORKDIR unset nothing changes
+    folder = Path(os.environ.get("ARABFGT_WORKDIR") or Path(__file__).resolve().parent)
     image = folder / "maincpu.bin"
     if not image.exists():
         raise SystemExit("maincpu.bin not found. Run build_rom.py first.")

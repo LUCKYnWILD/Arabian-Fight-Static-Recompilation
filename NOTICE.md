@@ -10,7 +10,7 @@ This project stands on other people's work. Please keep these notices with any c
 | Z80 interpreter (`runtime/z80.c`) | Written for this project | BSD-3-Clause (this project's licence) |
 | Everything else | This project | BSD-3-Clause |
 
-SDL2 (libsdl.org, zlib licence) is downloaded separately and is not included.
+SDL2 (libsdl.org, zlib licence: `third_party/LICENSE-SDL2.txt` in release zips) is not part of this repository. `Build Arabian Fight.bat` downloads it, and the RecompLauncher release zip includes SDL2's Visual C++ files so setup downloads nothing.
 
 ## Not included, on purpose
 

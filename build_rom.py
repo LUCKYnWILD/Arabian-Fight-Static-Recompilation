@@ -4,6 +4,7 @@
 Put this file in a folder with arabfgt.zip, then run:  py build_rom.py
 It writes maincpu.bin. Keep that file to yourself: it is the game's code.
 """
+import os
 import sys
 import zipfile
 import zlib
@@ -54,7 +55,8 @@ def build(files):
 
 
 def main():
-    folder = Path(__file__).resolve().parent
+    # RecompLauncher builds in its own data folder; with ARABFGT_WORKDIR unset nothing changes
+    folder = Path(os.environ.get("ARABFGT_WORKDIR") or Path(__file__).resolve().parent)
     version, image = build(read_zips(folder))
     (folder / "maincpu.bin").write_bytes(image)
     # The CPU starts at address FFFFF0, which is offset 0FFFF0 in this file.
