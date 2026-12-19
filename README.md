@@ -40,7 +40,7 @@ they are shown here only to illustrate the project, which includes none of the g
 
 1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the Windows zip (**`ArabianFight-v…-Windows-x64.zip`**) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
-3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click **`Build Arabian Fight.bat`**.
+3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click either **`ArabianFight.exe`** or **`Build Arabian Fight.bat`**. Both files effectively do the same thing. **`ArabianFight.exe`** can then be used to re-launch the game on future starts.
 
 That is all and the launcher does the rest!
 
@@ -55,9 +55,6 @@ That is all and the launcher does the rest!
 The first run can take several minutes and the game may close and reopen by itself a few times while it
 finds code the translator hasn't seen yet. This is normal and you can either let the attract mode play for a bit,
 play the game, and/or close the game at any moment during this time, it will not break anything.
-
-**`Play Arabian Fight.exe`** will be created in the main project folder after the first launch and it can be conveniently used
-to easily launch the game directly once it has built the game from your own ROM.
 
 Running the command: **`Build Arabian Fight.bat rebuild`** within a cmd window within your project folder will build
 the game again and relaunches the game once it finishes. (This is only necessary if you need to re-build the game
