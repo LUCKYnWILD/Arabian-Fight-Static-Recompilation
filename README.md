@@ -11,6 +11,8 @@ It is early software: see *Known limits*.
 **This project contains no game data.** You need your own copy of the arcade ROM set
 (`arabfgt.zip`, as used by MAME). See [NOTICE.md](NOTICE.md).
 
+[![Listed on PlayPorted](https://playported.com/badge.svg)](https://playported.com/ports/4184-arabian-fight/)
+
 ## Screenshots
 
 <p align="center"><img src="docs/screenshots/TitleScreen.png" alt="Title screen" width="560"></p>
