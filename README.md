@@ -40,7 +40,7 @@ they are shown here only to illustrate the project, which includes none of the g
 
 1. Head to [Releases](https://github.com/LUCKYnWILD/Arabian-Fight-Static-Recompilation/releases/latest) and download the Windows zip (**`ArabianFight-v…-Windows-x64.zip`**) to your Windows PC and extract it into a folder or (Code > Download ZIP on GitHub, then unzip it).
 2. Install the two necessary prerequisites: ([Python 3](https://www.python.org/downloads/) & [Visual Studio](https://visualstudio.microsoft.com/downloads/)), this project cannot install these for you (see *What you'll need:* section above).
-3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click either **`ArabianFight.exe`** or **`Build Arabian Fight.bat`**. Both files effectively do the same thing.
+3. Put your `arabfgt.zip` arcade ROM in the main game project folder alongside the other project files you just extracted and then Double-click either **`ArabianFight.exe`** or **`Build Arabian Fight.bat`**. Both files effectively do the same thing. **`ArabianFight.exe`** can then be used to re-launch the game on future starts.
 
 That is all and the launcher does the rest!
 
@@ -55,8 +55,6 @@ That is all and the launcher does the rest!
 The first run can take several minutes and the game may close and reopen by itself a few times while it
 finds code the translator hasn't seen yet. This is normal and you can either let the attract mode play for a bit,
 play the game, and/or close the game at any moment during this time, it will not break anything.
-
-**`ArabianFight.exe`** or **`Play Arabian Fight.exe`** can then be used to re-launch the game on future starts.
 
 Running the command: **`Build Arabian Fight.bat rebuild`** within a cmd window within your project folder will build
 the game again and relaunches the game once it finishes. (This is only necessary if you need to re-build the game
@@ -106,6 +104,7 @@ in the `controls.txt`.
 | **Alt + Enter** | Borderless fullscreen on and off (Alt + Tab works as usual). Remembered. |
 | **F9** | Window size: 640x448 up to 3840x2160 (4K); sizes too big for your screen are skipped |
 | **F10** | Scaling: sharp at any size, sharp in whole-number sizes, or smooth |
+| **F11** | Picture shape: the arcade's 4:3, 16:9 with blurred sides (nothing is stretched), or an experimental wider view that shows extra stage on each side (some stages look out of place there). In the two 16:9 choices, **F9** cycles the 16:9 window sizes |
 | **F8** | Scanlines: off, light, strong |
 | **F6 / F7** | Volume down / up (saved in `controls.txt`) |
 | **F5** | Read `controls.txt` again |
@@ -113,7 +112,7 @@ in the `controls.txt`.
 | **Esc** | Quit |
 
 Your choices are kept in small text files next to the game: `controls.txt` (keys, buttons, volume),
-`picture.txt` (size, scaling, scanlines), `fullscreen.txt`, and `eeprom.bin` (the game's own settings
+`picture.txt` (size, scaling, scanlines, picture shape), `fullscreen.txt`, and `eeprom.bin` (the game's own settings
 and high scores).
 
 ## Sound
