@@ -151,7 +151,6 @@ part of this project.
 - Four-player mode and all four characters have had little testing, and so far there has been
   no accuracy comparison with MAME. Both are on the to-do list.
 - No save states, no rewind, no shaders.
-- The RecompLauncher support has not been tried inside RecompLauncher itself yet.
 - Tested on one Windows machine so far. A build from an empty folder with `Build Arabian Fight.bat`
   works there.
 
