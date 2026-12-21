@@ -1,6 +1,6 @@
 # Arabian Fight static recompilation
 
-<a href="[https://recomplauncher.com](https://recomplauncher.com/game/arabian-fight-static-recompilation)"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+<a href="https://recomplauncher.com/game/arabian-fight-static-recompilation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
 A static recompilation of Sega's 1992 arcade game **Arabian Fight** (System 32) for Windows PC.
 Your own ROM files are translated into C, built with Visual Studio, and run natively with sound,
